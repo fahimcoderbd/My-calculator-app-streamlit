@@ -1,94 +1,198 @@
-🧮 Streamlit Calculator App
-A modular, structure-oriented calculator application built with Streamlit. This project demonstrates how to organize a Streamlit app by separating business logic, UI components, and the main execution entry point.
+# 🧮 Streamlit Calculator App
 
-(Note: Ensure your logo.png is placed inside the assets folder)
+A **clean, modular, and beginner-friendly calculator application** built with **Streamlit**. This project demonstrates **good project structure**, **separation of concerns**, and **scalable design**, making it ideal for learning, showcasing, or extending into larger Streamlit apps.
 
-🚀 Features
-This calculator is designed to perform basic arithmetic operations on two numbers:
+> ✅ Perfect for beginners who want to learn **real-world Python project organization**
 
-➕ Addition: Sum of two numbers.
+---
 
-➖ Subtraction: Difference between two numbers.
+## 🚀 Features
 
-✖️ Multiplication: Product of two numbers.
+This calculator performs basic arithmetic operations on two numbers with proper validation:
 
-➗ Division: Quotient of two numbers (includes zero-division handling).
+* ➕ **Addition** – Calculates the sum of two numbers
+* ➖ **Subtraction** – Calculates the difference
+* ✖️ **Multiplication** – Calculates the product
+* ➗ **Division** – Safely handles division (prevents division by zero)
 
-📂 Project Structure
-This project follows a modular design pattern to ensure scalability and code readability:
+Additional highlights:
 
-Plaintext
+* Modular file structure
+* Reusable UI components
+* Clean and readable code
+* Easy to extend with more operations
 
+---
+
+## 📂 Project Structure
+
+The project follows a **modular design pattern**, keeping logic, UI, and execution separate.
+
+```plaintext
+streamlit-calculator/
 ├── assets/
-│   └── logo.png          # Application logo/branding
-├── components.py         # Reusable UI elements (buttons, inputs)
-├── logic.py              # Calculation algorithms and UI assembly logic
-├── main.py               # Entry point (runs the app)
+│   └── logo.png          # Application logo / branding
+├── components.py         # Reusable UI components (inputs, buttons)
+├── logic.py              # Business logic + UI orchestration
+├── main.py               # Application entry point
 └── requirements.txt      # Project dependencies
-🛠️ Installation & Setup
-Follow these steps to set up the project locally.
+```
 
-1. Prerequisites
-Ensure you have Python installed (version 3.8 or higher).
+> ⚠️ Make sure `logo.png` is placed inside the `assets/` folder
 
-2. Clone the Repository
-Bash
+---
 
+## 🛠️ Installation & Setup
+
+### 1️⃣ Prerequisites
+
+* Python **3.8 or higher**
+* pip (Python package manager)
+
+Check your Python version:
+
+```bash
+python --version
+```
+
+---
+
+### 2️⃣ Clone the Repository
+
+```bash
 git clone <your-repository-url>
 cd streamlit-calculator
-3. Create a Virtual Environment (Recommended)
-Bash
+```
 
-# Windows
+---
+
+### 3️⃣ Create a Virtual Environment (Recommended)
+
+#### Windows
+
+```bash
 python -m venv venv
 venv\Scripts\activate
+```
 
-# Mac/Linux
+#### macOS / Linux
+
+```bash
 python3 -m venv venv
 source venv/bin/activate
-4. Install Dependencies
-Install Streamlit and other required packages via requirements.txt.
+```
 
-Bash
+---
 
+### 4️⃣ Install Dependencies
+
+```bash
 pip install -r requirements.txt
-(Note: Your requirements.txt should minimally contain streamlit)
+```
 
-▶️ Usage
-To start the application, run the main.py file using the Streamlit CLI:
+Minimal `requirements.txt`:
 
-Bash
+```plaintext
+streamlit
+```
 
+---
+
+## ▶️ Running the Application
+
+Start the Streamlit app using:
+
+```bash
 streamlit run main.py
-Once the server starts, the application will open automatically in your default web browser (usually at http://localhost:8501).
+```
 
-🧩 Module Breakdown
-main.py
-This is the execution script. It sets up the page configuration (title, icon) and calls the primary function from logic.py to render the application.
+After running the command:
 
-logic.py
-This file acts as the controller. It handles:
+* Streamlit will start a local server
+* The app will open automatically in your browser
+* Default URL: **[http://localhost:8501](http://localhost:8501)**
 
-Calculations: Python functions to add, subtract, multiply, and divide.
+---
 
-UI Assembly: It calls components from components.py and arranges them on the screen based on user interaction.
+## 🧩 Module Breakdown
 
-components.py
-This file contains pure UI elements to keep the code clean. It defines:
+### 🔹 `main.py`
 
-Number input fields.
+* Entry point of the application
+* Sets page configuration (title, icon, layout)
+* Calls the main render function from `logic.py`
 
-Operation buttons.
+---
 
-Layout containers (columns/tabs).
+### 🔹 `logic.py`
 
-🤝 Contributing
-Fork the repository.
+Acts as the **controller layer**:
 
-Create a new feature branch (git checkout -b feature/NewFeature).
+* Contains calculation functions
+* Handles user interactions
+* Connects UI components with business logic
+* Controls layout and app flow
 
-Commit your changes.
+---
 
-Push to the branch.
+### 🔹 `components.py`
 
-Open a Pull Request.
+Contains **pure UI components**:
+
+* Number input fields
+* Operation buttons
+* Column-based layouts
+
+> Keeps UI reusable and logic-free
+
+---
+
+## 🧠 Learning Outcomes
+
+By building this project, you learn:
+
+* How to structure a real-world Streamlit app
+* Why separation of logic and UI matters
+* How to write reusable components
+* Clean coding practices for Python projects
+
+---
+
+## 🌱 Future Improvements (Ideas)
+
+* Add scientific calculator functions
+* Keyboard input support
+* Calculation history
+* Dark / Light mode toggle
+* Convert into a desktop app
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch:
+
+   ```bash
+   git checkout -b feature/NewFeature
+   ```
+3. Commit your changes
+4. Push to your branch
+5. Open a Pull Request
+
+---
+
+## 📜 License
+
+This project is open-source and free to use for learning and personal projects.
+
+---
+
+### 👨‍💻 Developer
+
+**Fahim Abrar**
+Python Developer | Streamlit Learner
+
+> *“Build small, learn deep, grow fast.”* 🚀
